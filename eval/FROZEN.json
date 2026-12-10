@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "files": {
+    "single_turn.jsonl": {
+      "rows": 41,
+      "sha256_canonical": "4318cd8e037b009a3a7610c613b995735263e3e672f1c57667ce7bc0dbc9a3e8"
+    },
+    "dialogues.jsonl": {
+      "rows": 11,
+      "sha256_canonical": "6d684910fd231fa5acdd7002279f1f1aa057c31bbf46dc7dfd5876bf7b10fac9"
+    },
+    "scenarios.jsonl": {
+      "rows": 5,
+      "sha256_canonical": "032d1c64c8826d3122004e313433888d1179ee855dda354db508408174215a6f"
+    }
+  },
+  "documents_sha256": "d7b5354303d2f1c19bc3fa039e71630fe5f7a84f9b4d3c75f6e387b944d0c3b1",
+  "counts": {
+    "single-turn items": 41,
+    "by split": {
+      "dev": 8,
+      "test": 33
+    },
+    "by category": {
+      "topical": 18,
+      "identifier": 6,
+      "metadata": 13,
+      "out_of_corpus": 4
+    },
+    "dialogues": 11,
+    "dialogue turns": 50,
+    "scenarios": 5,
+    "probes by ability": {
+      "extraction": 5,
+      "multi_session": 5,
+      "temporal": 5,
+      "knowledge_update": 5,
+      "abstention": 5,
+      "preference": 4
+    },
+    "yes/no rows (expected_verdict)": 45
+  }
+}
